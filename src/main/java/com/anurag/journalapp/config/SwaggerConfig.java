@@ -21,19 +21,6 @@ public class SwaggerConfig {
                                 A secure and robust backend for a personal journaling application, enabling users to create, manage, and reflect on their daily entries with confidence.
                                 This platform features JWT-based authentication for security, cloud storage with MongoDB Atlas, and performance optimization through Redis caching.
 
-                                ### Features
-                                ---
-                                - **Secure User Authentication:** Full sign-up, sign-in, and password management with JWT.
-                                - **Cloud Data Storage:** Journal entries are securely stored in MongoDB Atlas.
-                                - **Performance Caching:** Redis is used to cache frequently accessed entries for faster retrieval.
-                                - **Email Verification:** SMTP-based email verification for new user sign-ups.
-                                - **Safe Deletion:** Soft-delete functionality with an archival system.
-                                - **Efficient Data Retrieval:** Paginated responses for journal entries (20 per page).
-
-                                ### </> Tech Stack
-                                ---
-                                - Spring Boot, MongoDB Atlas, Redis, AWS EC2, SMTP
-
                                 ### 🔗 Links
                                 ---
                                 - [Backend Repository](https://github.com/anurag-tarai/JournalApplication)
